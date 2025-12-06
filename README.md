@@ -1,1 +1,11 @@
-# repo-template
+
+  # Brainstorming Page
+
+  This is a code bundle for Brainstorming Page. The original project is available at https://www.figma.com/design/qHuA1moBDhXgaOqCCZCmSG/Brainstorming-Page.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
